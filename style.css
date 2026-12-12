@@ -789,3 +789,42 @@ ul, ol { list-style: none; }
 .project-row:hover .project-main h3, .project-row:focus-within .project-main h3 { color: var(--accent-bright); }
 .project-row:hover .project-num { color: var(--accent-bright); }
 .hero-name { position: relative; }
+
+/* ---- Profile photo + CSE-AIML student update ------------- */
+.profile-card { position: relative; margin: 0; align-self: start; }
+.profile-card img {
+  width: 100%; height: auto; display: block;
+  border: 1px solid var(--line);
+  filter: saturate(.92) contrast(1.02);
+}
+.profile-card::before, .profile-card::after {
+  content: ""; position: absolute; width: 20px; height: 20px; pointer-events: none; z-index: 2;
+  border-color: var(--accent); border-style: solid; border-width: 0;
+  transition: width .3s var(--ease), height .3s var(--ease);
+}
+.profile-card::before { left: -1px; top: -1px; border-top-width: 2px; border-left-width: 2px; }
+.profile-card::after { right: -1px; bottom: -1px; border-bottom-width: 2px; border-right-width: 2px; }
+.profile-card:hover::before, .profile-card:hover::after { width: 36px; height: 36px; }
+.profile-card figcaption {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: .8rem 0 0;
+}
+.profile-name { font-family: var(--font-display); font-weight: 600; font-size: 1.05rem; }
+.profile-sub {
+  font-family: var(--font-mono); font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-dim);
+}
+.contact-empty { color: var(--ink-faint); font-style: italic; }
+
+/* About now: photo | text | specs (desktop) */
+@media (min-width: 901px) {
+  .about-grid { grid-template-columns: 280px 1.3fr 1fr; gap: 3rem; align-items: start; }
+}
+@media (max-width: 900px) {
+  .about-grid { grid-template-columns: 1fr 1fr; }
+  .profile-card { max-width: 320px; }
+}
+@media (max-width: 640px) {
+  .about-grid { grid-template-columns: 1fr; }
+  .profile-card { max-width: 280px; }
+}
