@@ -596,6 +596,39 @@ ul, ol { list-style: none; }
 }
 .education-desc { color: var(--ink-dim); max-width: 38rem; }
 
+/* ---- Hobbies ----------------------------------------------- */
+.hobbies-context {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--ink-dim);
+  max-width: 36rem;
+  margin-bottom: 2rem;
+}
+
+.hobbies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.hobby-card {
+  border: 1px solid var(--line);
+  padding: 1.5rem;
+  transition: border-color 0.25s ease, transform 0.25s var(--ease);
+}
+
+.hobby-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+.hobby-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.hobby-card p { color: var(--ink-dim); }
+
 /* ---- Contact ----------------------------------------------- */
 .contact-grid {
   display: grid;
@@ -721,7 +754,7 @@ ul, ol { list-style: none; }
 /* ---- Responsive -------------------------------------------- */
 @media (max-width: 900px) {
   .hero-meta { grid-template-columns: repeat(2, 1fr); }
-  .about-grid, .skill-groups, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+  .about-grid, .skill-groups, .contact-grid, .hobbies-grid { grid-template-columns: 1fr; gap: 2.5rem; }
   .education-row { grid-template-columns: 1fr; gap: 0.75rem; }
 }
 

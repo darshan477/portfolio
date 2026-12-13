@@ -1,6 +1,7 @@
-# Local preview before pushing — run from anywhere:
+# Local preview before pushing - run from anywhere:
 #   powershell -ExecutionPolicy Bypass -File "C:\Users\darshan j\portfolio\serve.ps1"
 # Opens http://localhost:8000 in your browser. Ctrl+C to stop.
+# NOTE: Keep this file pure ASCII for Windows PowerShell 5.1.
 
 $ErrorActionPreference = 'Stop'
 Set-Location $PSScriptRoot

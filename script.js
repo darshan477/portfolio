@@ -311,7 +311,7 @@
   const navLinks = document.querySelectorAll('[data-nav]');
   const railLinks = document.querySelectorAll('[data-rail]');
   const hudSection = document.getElementById('hudSection');
-  const sectionIds = ['top', 'about', 'skills', 'work', 'education', 'contact'];
+  const sectionIds = ['top', 'about', 'skills', 'work', 'education', 'hobbies', 'contact'];
   const sections = sectionIds
     .map((id) => document.getElementById(id))
     .filter(Boolean);
